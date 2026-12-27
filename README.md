@@ -19,3 +19,15 @@ multi_desiese/
 └── app.py             web app
 ```
 
+## How to run (Windows PowerShell)
+
+Run these from the main project folder.
+
+```powershell
+python -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+.\.venv\Scripts\Activate.ps1
+python -m pip install pandas scikit-learn joblib streamlit
+python src/train_all.py
+python -m streamlit run app.py
+```
