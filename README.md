@@ -3,7 +3,7 @@
 
 A simple machine learning web app that predicts **diabetes**, **heart disease** and **stroke** from patient information.
 
-> For learning purposes only. This is not a medical diagnosis.
+>  This is not a medical diagnosis.
 
 ## Tools
 
