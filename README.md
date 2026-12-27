@@ -1,5 +1,7 @@
 <img width="949" height="414" alt="image" src="https://github.com/user-attachments/assets/3aae45e4-d850-49a3-8815-10b2be4fc17a" />
-# Multi-Disease Prediction
+
+
+## Multi-Disease Prediction
 
 A simple machine learning web app that predicts **diabetes**, **heart disease** and **stroke** from patient information.
 
