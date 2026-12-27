@@ -31,3 +31,12 @@ python -m pip install pandas scikit-learn joblib streamlit
 python src/train_all.py
 python -m streamlit run app.py
 ```
+
+## How it works
+
+1. The data is cleaned and split into training (80%) and testing (20%) sets.
+2. Logistic Regression, Decision Tree and Random Forest are compared using cross-validation.
+3. The best model for each disease is tested and saved.
+4. The app loads the saved model and makes a prediction from the values you enter.
+
+Test results are saved in `charts/all_model_results.csv`.
