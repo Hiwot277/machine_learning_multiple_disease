@@ -1,3 +1,4 @@
+<img width="949" height="414" alt="image" src="https://github.com/user-attachments/assets/3aae45e4-d850-49a3-8815-10b2be4fc17a" />
 # Multi-Disease Prediction
 
 A simple machine learning web app that predicts **diabetes**, **heart disease** and **stroke** from patient information.
@@ -8,11 +9,6 @@ A simple machine learning web app that predicts **diabetes**, **heart disease** 
 
 Python, pandas, scikit-learn, joblib and Streamlit.
 
-
-```
-<img width="949" height="414" alt="image" src="https://github.com/user-attachments/assets/cb0503ee-5dbe-4851-943c-b70717cc6ded" />
-
-## How to run (Windows PowerShell)
 
 ## How it works
 
